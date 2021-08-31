@@ -9,11 +9,13 @@ https://github.com/Ggr9d/Web-and-Mobile-Programming/blob/main/Documentation/Webs
 2. Create a GitHub account. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub 
 I already have a Github account, I have created a new repository with name ”Web and Mobile programming” and have cloned it to my local machine
 https://github.com/Ggr9d/Web-and-Mobile-Programming/blob/main/Documentation/Repository%20in%20Github.png
+
 https://github.com/Ggr9d/Web-and-Mobile-Programming/blob/main/Documentation/Folders.png
 
 3. Take screenshots of a repository creation and put them in the documentation folder in the local repository, and sync it to the remote repository  
 Took the screenshots and placed them in the local repository and synced it to the remote repository
 https://github.com/Ggr9d/Web-and-Mobile-Programming/blob/main/Documentation/Folder%20in%20local%20repo.png
+
 https://github.com/Ggr9d/Web-and-Mobile-Programming/blob/main/Documentation/Folder%20remote%20repo.png 
 
 4. Create an HTML document named "index.html" and place it in the source folder
@@ -36,6 +38,7 @@ https://github.com/Ggr9d/Web-and-Mobile-Programming/blob/main/Documentation/Pull
 
 8. Create an issue and describe your pull request
 https://github.com/Ggr9d/Web-and-Mobile-Programming/blob/main/Documentation/Create%20issue.png
+
 https://github.com/Ggr9d/Web-and-Mobile-Programming/blob/main/Documentation/Issue%20creation.png  
 
 9. Sync both local repositories with the source and documentation folders with the remote repository
