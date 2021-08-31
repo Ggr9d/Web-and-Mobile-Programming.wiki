@@ -1,3 +1,9 @@
+Wiki page for Web ICP1
+
+Student Name: Gayathri Garikapati
+
+Student ID: 16305660
+
 1.Show that you have WebStorm installed on your machine
 I have Web Storm installed on my machine
 
