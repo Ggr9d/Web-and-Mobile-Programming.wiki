@@ -75,3 +75,5 @@ Used fork on the repository named angular
 https://github.com/Ggr9d/Web-and-Mobile-Programming/blob/main/Documentation/Fork%20request.png
 
 https://github.com/Ggr9d/Web-and-Mobile-Programming/blob/main/Documentation/Fork%20repository.png
+
+Video link: https://youtu.be/UZ2bgE-6K2o
