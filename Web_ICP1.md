@@ -17,6 +17,8 @@ https://github.com/Ggr9d/Web-and-Mobile-Programming/blob/main/Documentation/WebS
 
 https://github.com/Ggr9d/Web-and-Mobile-Programming/blob/main/Documentation/Webstorm.png 
 
+Video link: https://youtu.be/UZ2bgE-6K2o
+
 2. Create a GitHub account. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub 
 I already have a Github account, I have created a new repository with name ”Web and Mobile programming” and have cloned it to my local machine
 
