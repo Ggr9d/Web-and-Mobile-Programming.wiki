@@ -65,6 +65,8 @@ https://github.com/Ggr9d/Web-and-Mobile-Programming/blob/main/ICP2/Documentation
 Output:
 https://github.com/Ggr9d/Web-and-Mobile-Programming/blob/main/ICP2/Documentation/CSS%20task2/output.png
 
+Video link: https://youtu.be/LP8ZE-i6_gg
+
 
 
 
